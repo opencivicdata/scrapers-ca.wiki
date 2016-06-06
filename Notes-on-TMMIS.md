@@ -26,3 +26,7 @@ I wasn't clear on the distinction, and so I sent an email to the Clerk's Office.
 > http://app.toronto.ca/tmmis/viewPublishedReport.do?function=getMinutesReport&meetingId=10971
 
 > And it is correct that the only item classifications we have are Action, Information or Presentation.
+
+-------------------
+* The `r` query param in some urls does not affect the rendering of the page. It is simply a way to resolve client-side caching issues.
+<sub>_Source: Private email with Dino Skordoulis, City Clerk's Office_</sub>
